@@ -1,4 +1,4 @@
-package exception;
+package br.com.dio.exception;
 
 public class UserNotFindException extends RuntimeException {
 
