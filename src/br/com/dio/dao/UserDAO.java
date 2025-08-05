@@ -1,4 +1,7 @@
+package br.com.dio.dao;
+
 import br.com.dio.exception.UserNotFindException;
+import br.com.dio.model.UserModel;
 
 import java.util.ArrayList;
 import java.util.List;
